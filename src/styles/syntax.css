@@ -1,0 +1,41 @@
+.tok-keyword {
+  color: #c792ea;
+}
+.tok-comment {
+  color: #77879a;
+}
+.tok-string,
+.tok-string2 {
+  color: #8fcf9e;
+}
+.tok-number,
+.tok-bool {
+  color: #e7ac75;
+}
+.tok-variableName {
+  color: #90c9ed;
+}
+.tok-typeName,
+.tok-className {
+  color: #e4c587;
+}
+.tok-propertyName {
+  color: #9ed5d3;
+}
+.tok-operator,
+.tok-punctuation {
+  color: #a7b4c8;
+}
+.tok-heading {
+  color: #68d6ad;
+  font-weight: bold;
+}
+:root:not([data-theme="dark"]) .tok-keyword {
+  color: #9048ae;
+}
+:root:not([data-theme="dark"]) .tok-string {
+  color: #207c49;
+}
+:root:not([data-theme="dark"]) .tok-variableName {
+  color: #266998;
+}
